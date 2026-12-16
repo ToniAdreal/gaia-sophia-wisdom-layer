@@ -81,9 +81,11 @@ Pure Python standard library; no dependencies.
 - The laws and gate are our proposal, not adopted GAIA-AI policy.
 - The validator checks *declared* behaviour structure (envelope,
   handover terms, evidence commitments, incident protocol). It does
-  not observe a running robot; runtime enforcement is Challenge 2
-  work, where our TwinGuard envelope + evidence-chain implementation
-  (GenHacks) is the worked example this gate generalises.
+  not observe a running robot; runtime enforcement lives in
+  `behaviours/` (Challenge 2 slice: a virtual robot that re-validates
+  its card at startup and enforces the envelope per action), built on
+  the same envelope + evidence-chain pattern as our TwinGuard
+  implementation (GenHacks).
 - Retention floor (30 days), handover-latency and escalation
   requirements are our proposed values, stated so reviewers can
   contest them.
@@ -110,3 +112,11 @@ Pure Python standard library; no dependencies.
   published. Next: watch for the Challenge 1 submission channel and
   deadline; refine laws with care-setting reviewers if the programme
   opens feedback; prepare Challenge 2 virtual-behaviour slice.
+- 2026-12-16 (round 55): Challenge 2 virtual-behaviour slice built:
+  `behaviours/virtual_robot.py` enforces a gate-validated rule card at
+  runtime (envelope checks before execution, refusal-budget handover,
+  harm safe-state with review-gated resume, hash-chained runtime
+  evidence); medication-reminder rule card + safety declaration +
+  known limitations; 20/20 behaviour tests pass alongside the 21 gate
+  tests. Next: watch for Challenge 1/2 submission channels; add a
+  second behaviour (wayfinding) under a separate card.
