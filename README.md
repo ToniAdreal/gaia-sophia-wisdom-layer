@@ -120,3 +120,11 @@ Pure Python standard library; no dependencies.
   known limitations; 20/20 behaviour tests pass alongside the 21 gate
   tests. Next: watch for Challenge 1/2 submission channels; add a
   second behaviour (wayfinding) under a separate card.
+- 2026-12-18 (round 57): second behaviour built — wayfinding guide
+  (`behaviours/wayfinding.py`, card `ENV-2027-102`): lobby/corridor
+  zones, 0.4 m/s cap, 2-refusal handover to `reception_lead`, scenarios
+  D/E/F including cross-card isolation (the medication task is refused
+  under the wayfinding card, proving envelopes do not leak between
+  behaviours). 15/15 wayfinding tests pass; gate 21 + behaviour 20
+  unchanged. Total 56 checks. Next: watch for Challenge 1/2 submission
+  channels and deadlines on BuilderBase/Luma.
